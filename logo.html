@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Viewer</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+.circular-frame {
+    width: 200px; /* adjust size as needed */
+    height: 200px; /* adjust size as needed */
+    border-radius: 50%; /* make it circular */
+    overflow: hidden; /* hide overflowing content */
+  }
+        
+        img {
+            max-width: 100%;
+            max-height: 100%;
+        }
+    </style>
+</head>
+<body>
+<div class="circular-frame">
+    <img src="logo.png" alt="Your Image">
+</div>
+</body>
+</html>

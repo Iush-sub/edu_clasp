@@ -1,0 +1,57 @@
+Sub CreateWebsitePresentation()
+    Dim pptApp As Object
+    Dim pptPres As Object
+    Dim slideIndex As Integer
+
+    ' Initialize PowerPoint application
+    Set pptApp = CreateObject("PowerPoint.Application")
+    pptApp.Visible = True
+
+    ' Open a new presentation
+    Set pptPres = pptApp.Presentations.Add
+
+    ' Add Introduction slide
+    slideIndex = pptPres.Slides.Count + 1
+    pptPres.Slides.Add slideIndex, ppLayoutTitle
+    With pptPres.Slides(slideIndex)
+        .Shapes(1).TextFrame.TextRange.Text = "Introduction"
+        .Shapes(2).TextFrame.TextRange.Text = "Welcome to Our Website Presentation"
+    End With
+
+    ' Add Advantages slide
+    slideIndex = pptPres.Slides.Count + 1
+    pptPres.Slides.Add slideIndex, ppLayoutText
+    With pptPres.Slides(slideIndex)
+        .Shapes(1).TextFrame.TextRange.Text = "Advantages"
+        .Shapes(2).TextFrame.TextRange.Text = "• Advantage 1" & vbCrLf & _
+                                              "• Advantage 2" & vbCrLf & _
+                                              "• Advantage 3"
+        .Shapes(2).TextFrame.TextRange.ParagraphFormat.Bullet.Style = ppBulletUnnumbered
+    End With
+
+    ' Add Limitations slide
+    slideIndex = pptPres.Slides.Count + 1
+    pptPres.Slides.Add slideIndex, ppLayoutText
+    With pptPres.Slides(slideIndex)
+        .Shapes(1).TextFrame.TextRange.Text = "Limitations"
+        .Shapes(2).TextFrame.TextRange.Text = "• Limitation 1" & vbCrLf & _
+                                              "• Limitation 2" & vbCrLf & _
+                                              "• Limitation 3"
+        .Shapes(2).TextFrame.TextRange.ParagraphFormat.Bullet.Style = ppBulletUnnumbered
+    End With
+
+    ' Add Conclusion slide
+    slideIndex = pptPres.Slides.Count + 1
+    pptPres.Slides.Add slideIndex, ppLayoutTitle
+    With pptPres.Slides(slideIndex)
+        .Shapes(1).TextFrame.TextRange.Text = "Conclusion"
+        .Shapes(2).TextFrame.TextRange.Text = "Thank you for your attention!"
+    End With
+
+    ' Apply some formatting to make slides more attractive
+    With pptPres.Designs(1).SlideMaster
+        .Background.Fill.BackColor.RGB = RGB(240, 240, 240)
+        .TextStyles(ppBodyStyle).Font.Size = 18
+        .TextStyles(ppTitleStyle).Font.Size = 24
+    End With
+End Sub

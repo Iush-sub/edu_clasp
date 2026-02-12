@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 5 Teachers</title>
+    <style>
+        /* Basic styling for the gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        /* Style for each gallery item */
+        .gallery-item {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .teacher-name {
+            text-align: center;
+            padding: 10px;
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery">
+        <!-- Teacher 1 -->
+        <div class="gallery-item" style="grid-column: 1 / span 2;">
+            <img src="rt.jpg" alt="Teacher 1">
+            <div class="teacher-name">Mrs.Rekha Thapa</div>
+        </div>
+        <!-- Teacher 2 -->
+        <div class="gallery-item" style="grid-row: 2 / span 2;">
+            <img src="nt.jpg" alt="Teacher 2">
+            <div class="teacher-name">Mr.Narayan Thapa</div>
+        </div>
+        <!-- Teacher 3 -->
+        <div class="gallery-item">
+            <img src="bb.jpg" alt="Teacher 3">
+            <div class="teacher-name">Mr.Bibek Baral</div>
+        </div>
+        <!-- Teacher 4 -->
+        <div class="gallery-item" style="grid-column: 2 / span 2;">
+            <img src="kls.jpg" alt="Teacher 4">
+            <div class="teacher-name">Mrs.Kumari Laxmi Subedi</div>
+        </div>
+        <!-- Teacher 5 -->
+        <div class="gallery-item">
+            <img src="id.jpg" alt="Teacher 5">
+            <div class="teacher-name">Mr.Indra Dahal</div>
+        </div>
+    </div>
+</body>
+</html>

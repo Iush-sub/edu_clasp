@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 5 Teachers Gallery</title>
+    <style>
+body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            background-image: url('logo1.png'); /* Replace 'background.jpg' with the path to your image */
+            background-size: cover; /* This ensures that the background image covers the entire viewport */
+            background-position: center; /* This centers the background image */
+            /* Optionally, you can add more styles here */
+        }
+
+        /* Basic styling for the gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        /* Style for each gallery item */
+        .gallery-item {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .teacher-name {
+            text-align: center;
+            padding: 10px;
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body><h1>
+    <div class="gallery">
+        <!-- Teacher 1 -->
+        <div class="gallery-item">
+            <a href="rt.html"><img src="rt.jpg" alt="Image 1"></a>
+            <div class="teacher-name">#1</div>
+        </div>
+        <!-- Teacher 2 -->
+        <div class="gallery-item">
+            <a href="nt.html"><img src="nt.jpg" alt="Image 1"></a>
+            <div class="teacher-name">#2</div>
+        </div>
+        <!-- Teacher 3 -->
+        <div class="gallery-item">
+             <a href="kls.html"><img src="kls.jpg" alt="Image 1"></a>
+            <div class="teacher-name">#3</div>
+        </div>
+        <!-- Teacher 4 -->
+        <div class="gallery-item">
+             <a href="id.html"><img src="id.jpg" alt="Image 1"></a>
+            <div class="teacher-name">#4</div>
+        </div>
+        <!-- Teacher 5 -->
+        <div class="gallery-item">
+             <a href="bb.html"><img src="bb.jpg" alt="Image 1"></a>
+            <div class="teacher-name">#5</div>
+        </div>
+            <!-- Teacher 6 -->
+            <div class="gallery-item">
+             <a href="home-page.html"><img src="back.webp" alt="Image 1"></a>
+            <div class="teacher-name">Back</div>
+        </div>
+    </div>
+</h1>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="width.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu_Clasp</title>
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffffff, #f2f5f8);
+            background-image: url('logo1.png'); /* Replace 'background.jpg' with the path to your image */
+            background-size: cover; /* This ensures that the background image covers the entire viewport */
+            background-position: center; /* This centers the background image */
+            /* Optionally, you can add more styles here */
+            position: relative; /* Necessary for the footer to be positioned relative to the body */
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        header img {
+            width: 100px; /* Adjust width as needed */
+            height: auto;
+        }
+        nav {
+            text-align: center;
+            margin-top: 20px;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 10px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .options {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .option {
+            margin: 10px;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 200px;
+            transition: transform 0.3s ease-in-out;
+        }
+        .option:hover {
+            transform: translateY(-5px);
+        }
+        .option h2 {
+            color: #333;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        .option p {
+            color: #666;
+            font-size: 1em;
+            margin-bottom: 0;
+        }
+        .subject-options {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .subject-options select {
+            padding: 10px;
+            font-size: 1em;
+        }
+        .subject-options button {
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .subject-options button:hover {
+            background-color: #555;
+        }
+        img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 4px solid #fff;
+            box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.8);
+        }
+.content {
+    padding: 40px; /* Increase padding to make content area larger */
+margin-bottom: 150px; /* Adjust this value to match footer height */
+flex: 1;
+  }
+ footer { 
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black */
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+.footer p {
+    margin: 10px 0;
+    font-size: 14px;
+  }
+  .footer a {
+    color: #fff;
+    text-decoration: none;
+  }
+.social-icons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  .social-icons a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 24px;
+    transition: transform 0.3s ease;
+  }
+  .social-icons a:hover {
+    transform: scale(1.2);
+      </style>
+</head>
+<body>
+    <header>
+        <div class="img">
+        <a href="logo.html"><img src="logo.png" alt="Logo"></a> <!-- Replace 'logo.png' with your logo image file -->
+        </div>
+        <nav>
+            <ul>
+                 <li><a href="home-page.html">Home</a></li>
+                <li><a href="top-trs.html">Top 5 teachers</a></li>
+                <li><a href="books.html">Books Recommended </a></li>
+                <li><a href="contact.html">Contact info</a></li> 
+                  <li><a href="schedule.html">Schedule</a></li>          
+                <!-- Add more navigation links as needed -->
+            </ul>
+        </nav>
+    </header>
+<div class="content">
+    <div class="subject-options">
+        <select id="subjectSelect">
+            <option value="Math">Math</option>
+            <option value="Physics">Physics</option>
+            <option value="Chemistry">Chemistry</option>
+             <option value="Computer">Computer</option>
+            <option value="English">English</option>
+            <option value="Nepali">Nepali</option>
+            <!-- Add more subject options as needed -->
+        </select>
+        <button onclick="redirectToSubject()">Select Subject</button>
+    </div>
+
+    <div class="options">
+        <div class="option">
+            <h1>#1</h1>
+            <p>This website only connects students to the best teacher known so far.(ie. acts as a mediator)</p>
+        </div>
+        <div class="option">
+            <h1>#2</h1>
+            <p>This website does not require any sign up procedure. Feel free to use it.</p>
+        </div>
+        <div class="option">
+            <h1>#3</h1>
+            <p>You may require to download zoom meeting or messenger for virtual communication and studying.</p>
+        </div>
+        <!-- Add more options as needed -->
+    </div>
+
+    <script>
+        function redirectToSubject() {
+            var selectElement = document.getElementById("subjectSelect");
+            var selectedValue = selectElement.value;
+            if (selectedValue) {
+                window.location.href = selectedValue + "teka.html"; // Assuming each subject has a corresponding HTML file
+            }
+        }
+    </script>
+</div>
+<footer class="footer">
+  <div>
+    <p style="font-size: 20px;">Contact us:</p>
+    <p>Email: edu_clasp_np@gmail.com</p>
+    <p>Phone:061-56438, 061-345627</p>
+ <p style="font-size: 20px;">Follow us</p></div>
+              <div class="social-icons">
+            <a href="#" target="_blank"><img src="facebook.png" class="net"></a>
+            <a href="#" target="_blank"><img src="insta.jpg" class="net"></a>
+            <a href="https://www.youtube.com/watch?v=BBJa32lCaaY" target="_blank"><img src="youtube.jpg" class="net"></a>
+        </div>
+        </div>
+        </div>
+<p>&copy; 2024 All Rights Reserved. Website by: Iush Subedi</p>
+ </body>
+</html>
+</body>
+</html>
